@@ -1,3 +1,6 @@
+
+
+
 {% macro get_season(x)%}
 CASE 
     WHEN Month(TO_TIMEStamp({{x}})) in (12,1,2)
